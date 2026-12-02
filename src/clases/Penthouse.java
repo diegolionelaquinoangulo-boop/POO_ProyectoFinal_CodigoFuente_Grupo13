@@ -13,6 +13,7 @@ public class Penthouse extends Unidad {
     public static final double PREMIUM_VISTA_INTERIOR = 0.06;
     public static final double FACTOR_AZOTEA = 0.8;
 
+    
     public Penthouse(String codigo, String codProyecto, String torre, int piso, double areaTechada,
                      double areaLibre, int dormitorios, String vista, double precioM2, String estado) {
         super(codigo, codProyecto, torre, piso, areaTechada, areaLibre, dormitorios, vista, precioM2, estado);
