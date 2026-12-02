@@ -50,3 +50,4 @@ public class GestionCliente {
     public Cliente[] obtenerClientes() { return Arrays.copyOf(clientes, total); }
     public int obtenerTotal() { return total; }
 }
+
