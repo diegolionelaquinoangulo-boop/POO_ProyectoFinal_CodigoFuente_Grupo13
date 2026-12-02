@@ -38,3 +38,5 @@ public class Empleado extends Usuario {
 
     public String getNombreCompleto() { return nombres + " " + apellidos; }
 }
+
+
