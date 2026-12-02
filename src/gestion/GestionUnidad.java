@@ -15,6 +15,8 @@ public class GestionUnidad {
     private Unidad[] unidades = new Unidad[50];
     private int total = 0;
 
+    
+
     public String registrar(Unidad u) {
         if (buscar(u.getCodProyecto(), u.getCodigo()) != null)
             return "Ya existe la unidad " + u.getCodigo() + " en el proyecto " + u.getCodProyecto() + ".";
