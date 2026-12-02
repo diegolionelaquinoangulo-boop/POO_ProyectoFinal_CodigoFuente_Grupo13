@@ -27,6 +27,7 @@ public class Observacion {
         this.fechaRegistro = fechaRegistro;
     }
 
+    
     public int getId() { return id; }
     public int getNroContrato() { return nroContrato; }
     public String getDescripcion() { return descripcion; }
