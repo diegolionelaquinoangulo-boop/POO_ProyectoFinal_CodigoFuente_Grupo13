@@ -38,3 +38,4 @@ public class GestionComprobante {
 
     public int obtenerTotal() { return total; }
 }
+
