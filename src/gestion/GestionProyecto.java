@@ -15,6 +15,7 @@ public class GestionProyecto {
     private Proyecto[] proyectos = new Proyecto[5];
     private int total = 0;
 
+    
     public String registrar(Proyecto p) {
         if (buscar(p.getCodigo()) != null) return "Ya existe un proyecto con el código " + p.getCodigo() + ".";
         if (total == proyectos.length) proyectos = Arrays.copyOf(proyectos, total * 2);
