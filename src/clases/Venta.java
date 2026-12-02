@@ -17,10 +17,8 @@ public class Venta {
     public static final String ENTREGADA = "Entregada";
     public static final String DESISTIDA = "Desistida";
 
-    /** Monto fijo de separacion (se descuenta de la cuota inicial). */
     public static final double MONTO_SEPARACION = 2000.0;
     public static final int DIAS_SEPARACION = 15;
-    /** 50% del precio es terreno (no gravado); el IGV 18% se aplica solo al otro 50%. */
     public static final double TASA_IGV_EFECTIVA = 0.5 * 0.18;
 
     private int nroContrato;
@@ -37,8 +35,8 @@ public class Venta {
     private String estado;
     private LocalDate fechaRegistro;
 
-    private double precioUnidadLista;   // segun tipo de unidad
-    private double precioUnidadNeto;    // con descuento / bono
+    private double precioUnidadLista;  
+    private double precioUnidadNeto;    
     private double montoAdicionales;
     private double montoPaquete;
 
