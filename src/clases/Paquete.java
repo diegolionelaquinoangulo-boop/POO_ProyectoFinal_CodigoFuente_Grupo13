@@ -15,6 +15,7 @@ public class Paquete {
     private String[] codAdicionales;
     private double precioPromo;
 
+    
     public Paquete(String codigo, String codProyecto, String nombre, String[] codAdicionales, double precioPromo) {
         this.codigo = codigo;
         this.codProyecto = codProyecto;
