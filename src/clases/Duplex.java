@@ -9,6 +9,7 @@ package clases;
  * @author Usuario
  */
 public class Duplex extends Unidad {
+    
     public static final double FACTOR_TERRAZA = 0.5;
 
     public Duplex(String codigo, String codProyecto, String torre, int piso, double areaTechada,
