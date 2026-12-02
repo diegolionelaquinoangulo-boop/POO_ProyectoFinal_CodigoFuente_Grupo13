@@ -22,6 +22,7 @@ public class GestionObservacion {
         Observacion o = new Observacion(correlativo++, nroContrato, descripcion, ingeniero, fecha);
         observaciones[total++] = o;
         return o;
+        
     }
 
     public Observacion buscar(int id) {
