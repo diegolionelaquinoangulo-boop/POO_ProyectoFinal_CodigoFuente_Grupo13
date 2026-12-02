@@ -34,3 +34,4 @@ public class ClienteMivivienda extends Cliente {
         return String.format("La unidad supera el valor máximo Mivivienda (S/ %,.2f): no aplica el Bono del Buen Pagador", VALOR_MAXIMO);
     }
 }
+
