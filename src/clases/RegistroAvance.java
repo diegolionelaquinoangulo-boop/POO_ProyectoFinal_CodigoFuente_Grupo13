@@ -34,3 +34,4 @@ public class RegistroAvance {
     public double getPorcentaje() { return porcentaje; }
     public LocalDate getFecha() { return fecha; }
 }
+
