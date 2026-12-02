@@ -21,3 +21,4 @@ public class ClienteHipotecario extends Cliente {
         return "Crédito Hipotecario: cuota inicial mínima 10%; el saldo lo desembolsa el banco";
     }
 }
+
