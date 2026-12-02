@@ -19,6 +19,7 @@ public class AvanceObra {
     public AvanceObra(String codProyecto, String torre) {
         this.codProyecto = codProyecto;
         this.torre = torre;
+        
     }
 
     public double getPonderado() {
