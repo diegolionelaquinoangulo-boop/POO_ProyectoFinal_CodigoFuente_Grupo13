@@ -340,6 +340,7 @@ public class GestionVenta {
         return sb.toString();
     }
 
+    
     public String validarEntrega(Venta v) {
         if (v.getEstado().equals(Venta.ENTREGADA)) return "La unidad ya fue entregada.";
         if (v.getEstado().equals(Venta.DESISTIDA)) return "La venta fue desistida; no se puede entregar.";
