@@ -15,6 +15,8 @@ public class Adicional {
     private double precio;
     private int cantidad; // cantidad disponible
 
+
+    
     public Adicional(String codigo, String codProyecto, String nombre, double precio, int cantidad) {
         this.codigo = codigo;
         this.codProyecto = codProyecto;
