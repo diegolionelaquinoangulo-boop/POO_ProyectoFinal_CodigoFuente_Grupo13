@@ -16,7 +16,7 @@ public class Cuota {
     public static final String INICIAL = "Cuota inicial (firma)";
     public static final String DIRECTA = "Cuota directa";
     public static final String SALDO = "Saldo final";
-    public static final double INTERES_MORATORIO_DIARIO = 0.0005; // 0.05% diario
+    public static final double INTERES_MORATORIO_DIARIO = 0.0005; 
 
     private int nro;
     private String tipo;
