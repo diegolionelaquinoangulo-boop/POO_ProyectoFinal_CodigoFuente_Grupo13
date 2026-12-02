@@ -66,3 +66,4 @@ public class Comprobante {
     public double getMora() { return mora; }
     public double getIgv() { return igv; }
 }
+
