@@ -78,3 +78,4 @@ public class GestionEmpleado {
     public Empleado[] obtenerEmpleados() { return Arrays.copyOf(empleados, total); }
     public int obtenerTotal() { return total; }
 }
+
