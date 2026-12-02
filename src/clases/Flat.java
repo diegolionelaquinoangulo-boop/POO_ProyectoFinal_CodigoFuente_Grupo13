@@ -15,6 +15,7 @@ public class Flat extends Unidad {
                 double areaLibre, int dormitorios, String vista, double precioM2, String estado) {
         super(codigo, codProyecto, torre, piso, areaTechada, areaLibre, dormitorios, vista, precioM2, estado);
     }
+    
 
     @Override
     public double calcularPrecio() {
